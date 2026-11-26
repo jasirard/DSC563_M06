@@ -32,17 +32,17 @@
 - **JSirard-M6-Tableau.twbx**: Tableau packaged workbook used for CDC dataset analysis and final presentation.
 - **DSC 563 Module 6 Presentation.pptx**: PowerPoint presentation used for DSC 563 Module 6 VoiceThread.
 - **m6-map-crosstab.png**: Evidence; Tableau Crosstab used for data validation.
-- **m6-map-final.png**: Evidence; Final map.
+- **m6-map-final.png**: Evidence; Final map combines prevalence and population impact into a single view.
 - **m6-barchart.png**: Evidence; Bar chart showing the top 15 Southeastern US counties impacted by adult obesity.
 - **m6-map-and-barchart.png**: Evidence; Adult obesity burden and paired bar chart.
-- **m6-map-initial.png**: Evidence; Initial map (base view from Module 5 improvement).
-- **m6-map-burden.png**: Evidence; 
-- **m6-map-combined.png**: Evidence; 
-- **m6-map-after.png**: Evidence; 
-- **m6-map-before.png**: Evidence; 
-- **m6-map-before-and-after.png**: Evidence; 
-- **m6-tooltip-perry-county-AL.png**: Evidence; 
-- **m6-tooltip-LA-county-CA.png**: Evidence; 
+- **m6-map-initial.png**: Evidence; Base view (from Module 5 improvement).
+- **m6-map-burden.png**: Evidence; Adult obesity population impact map by county.
+- **m6-map-combined.png**: Evidence; Side-by-side prevalence and population impact maps.
+- **m6-map-after.png**: Evidence; Improved Module 6 map.
+- **m6-map-before.png**: Evidence; Initial Module 6 map.
+- **m6-map-before-and-after.png**: Evidence; Side-by-side map showing improvements.
+- **m6-tooltip-perry-county-AL.png**: Evidence; Tooltip used in data validation.
+- **m6-tooltip-LA-county-CA.png**: Evidence; Tooltip used in data validation.
 - **README.md**: This document!
 
 **Dataset Summary** (CDC PLACES 2023):
