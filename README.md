@@ -26,12 +26,23 @@
    - Evidence (screenshots, before/after charts, etc.) are contained within the Tableau packaged workbook and PowerPoint presentation (see File Directory).
 
 **File Directory**:
-- **JSirard-M06-Practice.ipynb**: Google Colab workbook for Module 6 assignment practice using a simulated dataset.
+- **JSirard-M6-Practice.ipynb**: Google Colab workbook for Module 6 assignment practice using a simulated dataset.
 - **JSirard-M6-Practice.twb**: Tableau practice workbook for Module 6 using a simulated dataset.
 - **PLACES_Local_Data_for_Better_Health,_County_Data,_2025_release_20261105.zip**: Compressed CDC "PLACES" dataset used for Module 5 analysis and Tableau visualization work.
-- **JSirard-M6-Tableau.twbx**: Tableau packaged workbook used for CDC dataset analysis.
-- **DSC 563 Module 6 Presentation.pptx**: PowerPoint presentation for DSC 563 Module 6 VoiceThread.
-- **.png**: Image.
+- **JSirard-M6-Tableau.twbx**: Tableau packaged workbook used for CDC dataset analysis and final presentation.
+- **DSC 563 Module 6 Presentation.pptx**: PowerPoint presentation used for DSC 563 Module 6 VoiceThread.
+- **m6-map-crosstab.png**: Evidence; Tableau Crosstab used for data validation.
+- **m6-map-final.png**: Evidence; Final map.
+- **m6-barchart.png**: Evidence; Bar chart showing the top 15 Southeastern US counties impacted by adult obesity.
+- **m6-map-and-barchart.png**: Evidence; Adult obesity burden and paired bar chart.
+- **m6-map-initial.png**: Evidence; Initial map (base view from Module 5 improvement).
+- **m6-map-burden.png**: Evidence; 
+- **m6-map-combined.png**: Evidence; 
+- **m6-map-after.png**: Evidence; 
+- **m6-map-before.png**: Evidence; 
+- **m6-map-before-and-after.png**: Evidence; 
+- **m6-tooltip-perry-county-AL.png**: Evidence; 
+- **m6-tooltip-LA-county-CA.png**: Evidence; 
 - **README.md**: This document!
 
 **Dataset Summary** (CDC PLACES 2023):
