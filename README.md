@@ -1,4 +1,4 @@
-# DSC563 - Visualization Work for Module 5
+# DSC563 - Visualization Work for Module 6
 
 **Overview**:
 - Author: Jeffrey Sirard (MBA student, class of 2027)
@@ -28,7 +28,7 @@
 **File Directory**:
 - **JSirard-M6-Practice.ipynb**: Google Colab workbook for Module 6 assignment practice using a simulated dataset.
 - **JSirard-M6-Practice.twb**: Tableau practice workbook for Module 6 using a simulated dataset.
-- **PLACES_Local_Data_for_Better_Health,_County_Data,_2025_release_20261105.zip**: Compressed CDC "PLACES" dataset used for Module 5 analysis and Tableau visualization work.
+- **PLACES_Local_Data_for_Better_Health,_County_Data,_2025_release_20261105.zip**: Compressed CDC "PLACES" dataset used for Module 6 analysis and Tableau visualization work; Same dataset used for previous module.
 - **JSirard-M6-Tableau.twbx**: Tableau packaged workbook used for CDC dataset analysis and final presentation.
 - **DSC 563 Module 6 Presentation.pptx**: PowerPoint presentation used for DSC 563 Module 6 VoiceThread.
 - **m6-map-crosstab.png**: Evidence; Tableau Crosstab used for data validation.
